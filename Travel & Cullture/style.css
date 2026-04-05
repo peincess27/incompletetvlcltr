@@ -1,0 +1,161 @@
+*{
+    margin: 1px;
+}
+.navbar{
+    background-color: rgb(63, 63, 194);
+    border: 2px solid blue;
+    color: whitesmoke;
+    text-decoration: none;
+    display: flex;
+    padding: 10px 15px;
+    justify-content: space-between;
+}
+.nav{
+    border: none
+}
+.navlink{
+    text-decoration: none;
+    color: white;
+}
+.whole-header{
+    border: 1px solid green;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(imahe/bg.jpg);
+    background-size: cover;
+    background-repeat: none;
+    
+}
+.footer{
+    margin-top: 50%;
+}
+.Parent-Section{
+    background-image: url(imahe/mapabg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 50px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 50px;
+    margin-right: 20px;
+}
+.sec{
+    position: relative;
+    background-image: url(imahe/luzon.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: none;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px 9px;
+    width: 320px;
+    height: 300px;
+
+    
+}
+.sectwo{
+    position: relative;
+    background-image: url(imahe/visayas1.jpg);
+    background-size: cover;
+    background-position: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-top: 300px;
+    padding: 10px 9px;
+    width: 320px;
+    height: 300px;
+
+}
+.secthree{
+    position: relative;
+    background-image: url(imahe/mindanao.jpg);
+    background-size: cover;
+    background-position: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-top: 600px;
+    padding: 10px 9px;
+    width: 320px;
+    height: 300px;
+
+}
+.hl{
+    position: absolute;
+    top: 7%;
+    left: 40%;
+    transform: translate(-30%, -50%);
+    color: black;
+    font-size: 27px;
+    text-decoration: none;
+}
+.lu{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: black;
+    
+    text-decoration: none;
+}
+.hvm{
+    position: absolute;
+    top: 7%;
+    left: 40%;
+    transform: translate(-30%, -50%);
+    color: black;
+    font-size: 27px;
+    text-decoration: none;
+}
+.ul{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: black;
+    
+    text-decoration: none;
+}
+
+.h1{
+    position: absolute;
+    top: 7%;
+    left: 40%;
+    transform: translate(-30%, -50%);
+    color: black;
+    font-size: 27px;
+    text-decoration: none;
+}
+.sec img{
+    background-size: cover;
+}
+.Luzon-spot{
+    margin-left: 10px;
+}
+.spotsect{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid blue;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+}
+.Lsec{
+    border: 1px solid black;
+    position: relative; 
+}
+
+.text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: black;
+    font-size: 27px;
+    text-decoration: none;
+}
